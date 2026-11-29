@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Registration</title>
+</head>
+
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: rgb(215, 224, 240);
+        }
+
+        header {
+            background-color: #f0f0f0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        section {
+            padding: 20px;
+        }
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    </style>
+
+    <!-- Header Section -->
+    <header>
+        <h1>KR Mangalam University Annual Tech Fest 2026</h1>
+        <p>
+            Welcome to our Annual Tech Fest! Join us for an exciting day
+            filled with technology, creativity, competitions, and learning.
+        </p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About Event</a> |
+        <a href="#schedule">Schedule</a> |
+        <a href="#registration">Registration</a>
+    </nav>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Welcome to Tech Fest 2026</h2>
+
+            <!-- Event Image -->
+            <img src="https://specials-images.forbesimg.com/imageserve/6200b0dddcf32d3be937fa84/960x0.jpg"
+                 alt="College students attending an event"
+                 width="600">
+
+            <p>
+                Tech Fest 2026 is a college event designed to encourage
+                students to explore technology, innovation and creativity.
+            </p>
+        </section>
+
+        <!-- About Event Section -->
+        <section id="about">
+            <h2>About the Event</h2>
+
+            <p>
+                The event brings together students from different departments
+                to participate in exciting technical and creative activities.
+            </p>
+
+            <h3>Activities Included</h3>
+
+            <ul>
+                <li>Coding Competition</li>
+                <li>Web Development Challenge</li>
+                <li>Quiz Competition</li>
+                <li>Project Exhibition</li>
+                <li>Robotics Demonstration</li>
+                <li>Gaming Competition</li>
+            </ul>
+        </section>
+
+        <!-- Schedule Section -->
+        <section id="schedule">
+            <h2>Event Schedule</h2>
+
+            <table border="1" cellpadding="10">
+                <tr>
+                    <th>Event Name</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Venue</th>
+                </tr>
+
+                <tr>
+                    <td>Inauguration</td>
+                    <td>15 October 2026</td>
+                    <td>9:00 AM - 10:00 AM</td>
+                    <td>Auditorium</td>
+                </tr>
+
+                <tr>
+                    <td>Coding Competition</td>
+                    <td>15 October 2026</td>
+                    <td>10:30 AM - 12:00 PM</td>
+                    <td>Computer Lab</td>
+                </tr>
+
+                <tr>
+                    <td>Quiz Competition</td>
+                    <td>15 October 2026</td>
+                    <td>12:30 PM - 1:30 PM</td>
+                    <td>Seminar Hall</td>
+                </tr>
+
+                <tr>
+                    <td>Project Exhibition</td>
+                    <td>15 October 2026</td>
+                    <td>2:00 PM - 4:00 PM</td>
+                    <td>Exhibition Hall</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Registration Section -->
+        <section id="registration">
+            <h2>Event Registration Form</h2>
+
+            <form>
+
+                <!-- Full Name -->
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name" required>
+                <br><br>
+
+                <!-- Email -->
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+                <br><br>
+
+                <!-- Phone Number -->
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number"
+                       pattern="[0-9]{10}" required>
+                <br><br>
+
+                <!-- Gender -->
+                <label>Gender:</label><br>
+
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+
+                <br><br>
+
+                <!-- Course / Department -->
+                <label for="course">Course / Department:</label><br>
+                <select id="course" name="course" required>
+                    <option value="">-- Select Department --</option>
+                    <option value="Cyber Security">Cyber Security</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Mechanical">Mechanical</option>
+                    <option value="Management">Management</option>
+                </select>
+
+                <br><br>
+
+                <!-- Event Selection -->
+                <label for="event">Select Event:</label><br>
+                <select id="event" name="event" required>
+                    <option value="">-- Select an Event --</option>
+                    <option value="Coding Competition">Coding Competition</option>
+                    <option value="Web Development Challenge">
+                        Web Development Challenge
+                    </option>
+                    <option value="Quiz Competition">
+                        Quiz Competition
+                    </option>
+                    <option value="Project Exhibition">
+                        Project Exhibition
+                    </option>
+                    <option value="Robotics Demonstration">
+                        Robotics Demonstration
+                    </option>
+                    <option value="Gaming Competition">
+                        Gaming Competition
+                    </option>
+                </select>
+
+                <br><br>
+
+                <!-- Message / Comments -->
+                <label for="message">Message / Comments:</label><br>
+                <textarea id="message" name="message"
+                          rows="5" cols="40"
+                          placeholder="Enter your message or comments">
+                </textarea>
+
+                <br><br>
+
+                <!-- Submit and Reset Buttons -->
+                <input type="submit" value="Submit Registration">
+                <input type="reset" value="Reset Form">
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 KR Mangalam University | Annual Tech Fest</p>
+        <p>Contact: techfest@krmangalam.edu.in</p>
+    </footer>
+
+</body>
+</html>
